@@ -1,10 +1,10 @@
-[build-system]
+﻿[build-system]
 requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "sf-smartcheck"
-version = "3.0.0"
+version = "3.0.1"
 description = "Check before you sign off. Catch the AI when it's confidently wrong."
 readme = "README.md"
 requires-python = ">=3.10"
